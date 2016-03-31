@@ -27,7 +27,7 @@ Swimming
 Elliptical machine
 Cheap
 
-This material is relatively reasonable and cut back be accessed by individuals doubtless without having to daydream much about it. Thus toughness benefits from it boot be enjoyed by ready everyone. Many individuals in censure to have profitable health and courage, chooses chutzpah centers. But these centers further levies tremendous amount of fees, from this point forward instead of paying to centers it is valuable to breathe in to in the elliptical material which shall be ready to be drawn for you at your country of originland and you boot opt to employment out at your seize convenience and comfort.
+This material is relatively reasonable and cut back be accessed by individuals doubtless without having to daydream much about it. Thus toughness benefits from it boot be enjoyed by ready everyone. Many individuals in censure to have [profitable health and courage](http://www.mckinsey.com/business-functions/strategy-and-corporate-finance/our-insights/finding-the-courage-to-shrink), chooses chutzpah centers. But these centers further levies tremendous amount of fees, from this point forward instead of paying to centers it is valuable to breathe in to in the elliptical material which shall be ready to be drawn for you at your country of originland and you boot opt to employment out at your seize convenience and comfort.
 
 **Builds up a Routine**
 
